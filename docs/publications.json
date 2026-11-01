@@ -1,11 +1,11 @@
 {
   "orcid_id": "0000-0002-8255-9494",
   "owner_name": "Vinícius de Paula",
-  "last_updated_utc": "2026-10-01T11:37:01.404893+00:00",
+  "last_updated_utc": "2026-11-01T13:21:39.235439+00:00",
   "total": 55,
   "orcid_sync": {
-    "orcid_public_groups": 55,
-    "orcid_public_source_versions": 70,
+    "orcid_public_groups": 56,
+    "orcid_public_source_versions": 74,
     "displayed_outputs": 55,
     "grouped_source_versions": [
       {
@@ -21,20 +21,22 @@
       {
         "title": "Breaking the cycle: A novel eco-friendly strategy for poly(hexamethylene 2,5-furandicarboxylate) synthesis and recycling",
         "category": "articles",
-        "preferred_put_code": 203607653,
+        "preferred_put_code": 230202151,
         "source_put_codes": [
           203385432,
-          203607653
+          203607653,
+          230202151
         ]
       },
       {
         "title": "The Evaluation of Eutectic Solvents as Catalysts for Mediating the Greener Synthesis of Poly(alkylene 2,5-furandicarboxylate)s",
         "category": "articles",
-        "preferred_put_code": 202931890,
+        "preferred_put_code": 230202148,
         "source_put_codes": [
           200687836,
           200909474,
-          202931890
+          202931890,
+          230202148
         ]
       },
       {
@@ -49,10 +51,11 @@
       {
         "title": "Closing the Loop: Greener and Efficient Hydrolytic Depolymerization for the Recycling of Polyesters Using Biobased Eutectic Solvents",
         "category": "articles",
-        "preferred_put_code": 178658110,
+        "preferred_put_code": 230202150,
         "source_put_codes": [
           178658110,
-          179904996
+          179904996,
+          230202150
         ]
       },
       {
@@ -104,7 +107,8 @@
       }
     ],
     "skipped_work_types": {
-      "lecture-speech": 1
+      "lecture-speech": 1,
+      "other": 1
     },
     "hidden_by_overrides": 0,
     "note": "ORCID groups can contain several source versions, or occasionally distinct poster/abstract contributions. The website rebuilds from ORCID at every successful sync."
@@ -358,38 +362,6 @@
       ]
     },
     {
-      "id": "orcid:203607653",
-      "orcid_put_code": 203607653,
-      "type": "journal-article",
-      "category": "articles",
-      "title": "Breaking the cycle: A novel eco-friendly strategy for poly(hexamethylene 2,5-furandicarboxylate) synthesis and recycling",
-      "year": 2026,
-      "month": 4,
-      "day": null,
-      "venue": "Sustainable Chemistry and Pharmacy",
-      "authors": [
-        "Feriel Abid",
-        "Paula S.S. Lacerda",
-        "Vinícius de Paula",
-        "Catarina F. Araújo",
-        "Fabio Aricò",
-        "Armando J.D. Silvestre",
-        "Andreia F. Sousa"
-      ],
-      "doi": "10.1016/j.scp.2026.102334",
-      "url": "https://doi.org/10.1016/j.scp.2026.102334",
-      "citation": "@article {\n\tauthor = {Feriel Abid and Paula S.S. Lacerda and Vinícius de Paula and Catarina F. Araújo and Fabio Aricò and Armando J.D. Silvestre and Andreia F. Sousa},\n\ttitle = {Breaking the cycle: A novel eco-friendly strategy for poly(hexamethylene 2,5-furandicarboxylate) synthesis and recycling},\n\tjournal = {Sustainable Chemistry and Pharmacy},\n\tyear = {2026},\n\tmonth = {apr},\n\turl = {http://dx.doi.org/10.1016/j.scp.2026.102334},\n\tdoi = {10.1016/j.scp.2026.102334}\n}",
-      "external_ids": {
-        "source-work-id": "cv-prod-id-4925952",
-        "issn": "2352-5541",
-        "doi": "10.1016/j.scp.2026.102334"
-      },
-      "source_put_codes": [
-        203385432,
-        203607653
-      ]
-    },
-    {
       "id": "orcid:211833977",
       "orcid_put_code": 211833977,
       "type": "journal-article",
@@ -443,6 +415,37 @@
       ]
     },
     {
+      "id": "orcid:230202148",
+      "orcid_put_code": 230202148,
+      "type": "journal-article",
+      "category": "articles",
+      "title": "The Evaluation of Eutectic Solvents as Catalysts for Mediating the Greener Synthesis of Poly(alkylene 2,5-furandicarboxylate)s",
+      "year": 2026,
+      "month": null,
+      "day": null,
+      "venue": "Molecules",
+      "authors": [
+        "Agostinho, B.",
+        "de Paula, V.",
+        "Silvestre, A.J.D.",
+        "Sousa, A.F."
+      ],
+      "doi": "10.3390/molecules31010077",
+      "url": "https://doi.org/10.3390/molecules31010077",
+      "citation": "@article{de Paula2026,title = {The Evaluation of Eutectic Solvents as Catalysts for Mediating the Greener Synthesis of Poly(alkylene 2,5-furandicarboxylate)s},journal = {Molecules},year = {2026},volume = {31},number = {1},author = {Agostinho, B. and de Paula, V. and Silvestre, A.J.D. and Sousa, A.F.}}",
+      "external_ids": {
+        "doi": "10.3390/molecules31010077",
+        "eid": "2-s2.0-105027194759",
+        "issn": "14203049"
+      },
+      "source_put_codes": [
+        200687836,
+        200909474,
+        202931890,
+        230202148
+      ]
+    },
+    {
       "id": "orcid:214424741",
       "orcid_put_code": 214424741,
       "type": "journal-article",
@@ -472,34 +475,36 @@
       ]
     },
     {
-      "id": "orcid:202931890",
-      "orcid_put_code": 202931890,
+      "id": "orcid:230202151",
+      "orcid_put_code": 230202151,
       "type": "journal-article",
       "category": "articles",
-      "title": "The Evaluation of Eutectic Solvents as Catalysts for Mediating the Greener Synthesis of Poly(alkylene 2,5-furandicarboxylate)s",
-      "year": 2025,
-      "month": 12,
-      "day": 24,
-      "venue": "Molecules",
+      "title": "Breaking the cycle: A novel eco-friendly strategy for poly(hexamethylene 2,5-furandicarboxylate) synthesis and recycling",
+      "year": 2026,
+      "month": null,
+      "day": null,
+      "venue": "Sustainable Chemistry and Pharmacy",
       "authors": [
-        "Agostinho, Beatriz",
-        "de Paula, Vinícius",
-        "Silvestre, Armando J. D.",
-        "Sousa, Andreia F.",
-        "Autor correspondente: Sousa, Andreia F.."
+        "Abid, F.",
+        "Lacerda, P.S.S.",
+        "de Paula, V.",
+        "Araújo, C.F.",
+        "Aricò, F.",
+        "Silvestre, A.J.D.",
+        "Sousa, A.F."
       ],
-      "doi": "10.3390/molecules31010077",
-      "url": "https://doi.org/10.3390/molecules31010077",
-      "citation": "@article {\n\tauthor = {Agostinho, Beatriz and de Paula, Vinícius and Silvestre, Armando J. D. and Sousa, Andreia F. and Autor correspondente: Sousa, Andreia F..},\n\ttitle = {The Evaluation of Eutectic Solvents as Catalysts for Mediating the Greener Synthesis of Poly(alkylene 2,5-furandicarboxylate)s},\n\tjournal = {Molecules},\n\tvolume = {31},\n\tnumber = {1},\n\tpages = {77},\n\tyear = {2025},\n\tmonth = {dec},\n\turl = {https://doi.org/10.3390/molecules31010077},\n\tdoi = {10.3390/molecules31010077}\n}",
+      "doi": "10.1016/j.scp.2026.102334",
+      "url": "https://doi.org/10.1016/j.scp.2026.102334",
+      "citation": "@article{de Paula2026,title = {Breaking the cycle: A novel eco-friendly strategy for poly(hexamethylene 2,5-furandicarboxylate) synthesis and recycling},journal = {Sustainable Chemistry and Pharmacy},year = {2026},volume = {50},author = {Abid, F. and Lacerda, P.S.S. and de Paula, V. and Ara{\\'u}jo, C.F. and Aric{\\`o}, F. and Silvestre, A.J.D. and Sousa, A.F.}}",
       "external_ids": {
-        "source-work-id": "cv-prod-id-4885944",
-        "issn": "1420-3049",
-        "doi": "10.3390/molecules31010077"
+        "doi": "10.1016/j.scp.2026.102334",
+        "eid": "2-s2.0-105034576496",
+        "issn": "23525541"
       },
       "source_put_codes": [
-        200687836,
-        200909474,
-        202931890
+        203385432,
+        203607653,
+        230202151
       ]
     },
     {
@@ -743,34 +748,6 @@
       ]
     },
     {
-      "id": "orcid:178658110",
-      "orcid_put_code": 178658110,
-      "type": "journal-article",
-      "category": "articles",
-      "title": "Closing the Loop: Greener and Efficient Hydrolytic Depolymerization for the Recycling of Polyesters Using Biobased Eutectic Solvents",
-      "year": 2025,
-      "month": 3,
-      "day": 10,
-      "venue": "ACS Sustainable Chemistry & Engineering",
-      "authors": [
-        "Vinícius de Paula",
-        "Simão V. Pandeirada",
-        "Paulo J. A. Ribeiro-Claro",
-        "Armando J. D. Silvestre",
-        "Andreia F. Sousa"
-      ],
-      "doi": "10.1021/acssuschemeng.4c09545",
-      "url": "https://doi.org/10.1021/acssuschemeng.4c09545",
-      "citation": null,
-      "external_ids": {
-        "doi": "10.1021/acssuschemeng.4c09545"
-      },
-      "source_put_codes": [
-        178658110,
-        179904996
-      ]
-    },
-    {
       "id": "orcid:176362881",
       "orcid_put_code": 176362881,
       "type": "conference-poster",
@@ -843,6 +820,37 @@
       "external_ids": {},
       "source_put_codes": [
         177319992
+      ]
+    },
+    {
+      "id": "orcid:230202150",
+      "orcid_put_code": 230202150,
+      "type": "journal-article",
+      "category": "articles",
+      "title": "Closing the Loop: Greener and Efficient Hydrolytic Depolymerization for the Recycling of Polyesters Using Biobased Eutectic Solvents",
+      "year": 2025,
+      "month": null,
+      "day": null,
+      "venue": "ACS Sustainable Chemistry and Engineering",
+      "authors": [
+        "de Paula, V.",
+        "Pandeirada, S.V.",
+        "Ribeiro-Claro, P.J.A.",
+        "Silvestre, A.J.D.",
+        "Sousa, A.F."
+      ],
+      "doi": "10.1021/acssuschemeng.4c09545",
+      "url": "https://doi.org/10.1021/acssuschemeng.4c09545",
+      "citation": "@article{de Paula2025,title = {Closing the Loop: Greener and Efficient Hydrolytic Depolymerization for the Recycling of Polyesters Using Biobased Eutectic Solvents},journal = {ACS Sustainable Chemistry and Engineering},year = {2025},volume = {13},number = {9},pages = {3577-3587},author = {de Paula, V. and Pandeirada, S.V. and Ribeiro-Claro, P.J.A. and Silvestre, A.J.D. and Sousa, A.F.}}",
+      "external_ids": {
+        "doi": "10.1021/acssuschemeng.4c09545",
+        "eid": "2-s2.0-86000433308",
+        "issn": "21680485"
+      },
+      "source_put_codes": [
+        178658110,
+        179904996,
+        230202150
       ]
     },
     {
