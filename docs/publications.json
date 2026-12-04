@@ -1,12 +1,12 @@
 {
   "orcid_id": "0000-0002-8255-9494",
   "owner_name": "Vinícius de Paula",
-  "last_updated_utc": "2026-12-02T02:23:19.716809+00:00",
-  "total": 55,
+  "last_updated_utc": "2026-12-04T09:02:57.793718+00:00",
+  "total": 56,
   "orcid_sync": {
-    "orcid_public_groups": 56,
-    "orcid_public_source_versions": 74,
-    "displayed_outputs": 55,
+    "orcid_public_groups": 57,
+    "orcid_public_source_versions": 75,
+    "displayed_outputs": 56,
     "grouped_source_versions": [
       {
         "title": "From Venice to the World: Inspiring the Next Generation of Green Chemists",
@@ -114,6 +114,36 @@
     "note": "ORCID groups can contain several source versions, or occasionally distinct poster/abstract contributions. The website rebuilds from ORCID at every successful sync."
   },
   "works": [
+    {
+      "id": "orcid:235511209",
+      "orcid_put_code": 235511209,
+      "type": "journal-article",
+      "category": "articles",
+      "title": "Harnessing the Potential of Rationally Selected Bio-based Solvents for the Physical Recycling of Acrylonitrile−Butadiene−Styrene: The Curious Case of WEEE",
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "venue": "ACS Sustainable Resource Management",
+      "authors": [
+        "Vinícius de Paula",
+        "Paula S. S. Lacerda",
+        "Catarina F. Araújo",
+        "Paulo Ribeiro-Claro",
+        "Nathanaël Guigo",
+        "Filipe H. B. Sosa",
+        "Ana M. Ferreira",
+        "Andreia F. Sousa"
+      ],
+      "doi": "10.1021/acssusresmgt.6c00484",
+      "url": "https://doi.org/10.1021/acssusresmgt.6c00484",
+      "citation": null,
+      "external_ids": {
+        "doi": "10.1021/acssusresmgt.6c00484"
+      },
+      "source_put_codes": [
+        235511209
+      ]
+    },
     {
       "id": "orcid:227214843",
       "orcid_put_code": 227214843,
